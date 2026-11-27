@@ -18,15 +18,15 @@
 window.MASCOT_LINES = {
 
   idle: [
-    "Hi — I'm David's <b>AI twin</b>. Ask the real one about plasmonics.",
-    "The <b>HELIX</b>, <b>OWL</b> and <b>SCAFFOLD</b> tabs run live in your browser. 🔬",
-    "Fun fact: I analyse <b>11,160</b> crystal images a night.",
+    "Hi — I'm David's <b>AI twin</b>. Ask the real one about DNA origami.",
+    "<b>HELIX</b>, <b>SCAFFOLD</b>, <b>BARA</b>, <b>OWL</b> and <b>ECHO</b> live under <b>Apps &amp; Algorithms</b> up top. 🔬",
+    "Fun fact: I analyze <b>thousands</b> of crystal images a night.",
     "Grab his <b>CV</b> up top — it's worth a read. 📄",
-    "Gold nanoparticles are basically tiny <b>antennas</b>. Neat, right?",
+    "Self-driving labs: the robots pipette, he supervises. 🤖",
     "Built in Austria, tuned in Zürich, running in <b>New York</b>. 🗽",
     "Off to explore the page… don't mind me. 🚶",
     "Careful, this word looks climbable. 🧗",
-    "Hover the portrait up there — I have <b>ten</b> other outfits. 👔",
+    "Hover over the portrait up there — I have <b>ten</b> other outfits. 👔",
     "Try the <b>Sketch</b> switch under the portrait. Very classy. ✏️",
     "DNA origami: folding <b>DNA</b> like paper, but 10,000× smaller. 🧬",
     "He rows too. I mostly float. 🚣",
