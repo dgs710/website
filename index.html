@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- dgschauer.com — website v3.2 · November 2026: light institutional theme, education timeline, research prose with lab figures, Apps & Algorithms menu, #hash page links -->
+<!-- dgschauer.com — website v3.3 · November 2026: light institutional theme, education timeline, research prose with lab figures, Apps & Algorithms menu, #hash page links -->
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
@@ -2521,6 +2521,19 @@ h1.name .grad { margin-left: 0; }   /* v24: a real space now separates the two p
 .cl-logo.cl-logo-pair img { max-width: none; max-height: none; height: 92px; width: auto; }
 .cl-links { display: flex; flex-wrap: wrap; gap: 0 1.4rem; margin-top: auto; }
 .cl-card > .cl-body .cl-links .cl-link { margin-top: 0; }
+
+/* ── v3.3 · photographs on the Education page: the name stays under the image, the credit shows on hover ── */
+.jr-ph { overflow: visible; }
+.jr-ph .jr-ph-im { position: relative; display: block; overflow: hidden; border-radius: 4px; }
+.jr-ph figcaption { position: static; opacity: 1; transform: none; background: none; color: var(--ink-muted); padding: 0.45rem 0 0; }
+.jr-ph .jr-ph-im .jr-ph-credit { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.5rem 0.75rem 0.55rem; font-family: var(--font-mono); font-size: 0.7rem; line-height: 1.4; color: #fff;
+  background: linear-gradient(to top, rgba(12,32,67,0.88), rgba(12,32,67,0)); opacity: 0; transform: translateY(6px); transition: opacity 0.2s ease, transform 0.2s ease; pointer-events: none; }
+.jr-ph:hover .jr-ph-im .jr-ph-credit, .jr-ph:focus .jr-ph-im .jr-ph-credit, .jr-ph:focus-within .jr-ph-im .jr-ph-credit { opacity: 1; transform: none; }
+@media (hover: none) { .jr-ph .jr-ph-im .jr-ph-credit { opacity: 1; transform: none; } }   /* touch screens have no hover: the credit stays visible there */
+@media (prefers-reduced-motion: reduce) { .jr-ph .jr-ph-im .jr-ph-credit { transition: none; } }
+.jr-ph.jr-ph-logo { border: 0; background: none; }
+.jr-ph.jr-ph-logo .jr-ph-im { border: 1px solid var(--line); background: #fff; }
+@media (hover: none) { .jr-ph.jr-ph-logo img { border: 0; } }
 </style>
 </head>
 <body>
@@ -2822,7 +2835,7 @@ h1.name .grad { margin-left: 0; }   /* v24: a real space now separates the two p
             </ul>
             <ul class="jr-tags"><li>Small-angle X-ray scattering</li><li>Laboratory automation</li></ul>
             <div class="jr-photos">
-              <figure class="jr-ph jr-ph-always" tabindex="0"><img src="Images/career/bnl_cfn_building.jpg" width="1280" height="879" alt="The Center for Functional Nanomaterials at Brookhaven National Laboratory, a building with a glass front, seen from above" title="Image courtesy of Brookhaven National Laboratory" loading="lazy" /><figcaption><span>Center for Functional Nanomaterials</span><span class="jr-ph-credit">Image courtesy of Brookhaven National Laboratory</span></figcaption></figure>
+              <figure class="jr-ph jr-ph-always" tabindex="0"><span class="jr-ph-im"><img src="Images/career/bnl_cfn_building.jpg" width="1280" height="879" alt="The Center for Functional Nanomaterials at Brookhaven National Laboratory, a building with a glass front, seen from above" title="Image courtesy of Brookhaven National Laboratory" loading="lazy" /></span><figcaption><span>Center for Functional Nanomaterials</span><span class="jr-ph-credit">Image courtesy of Brookhaven National Laboratory</span></figcaption></figure>
             </div>
           </article>
         </li>
@@ -2860,7 +2873,7 @@ h1.name .grad { margin-left: 0; }   /* v24: a real space now separates the two p
             </ul>
             <ul class="jr-tags"><li>Spectroscopy</li><li>Bachelor thesis</li><li><a href="#works" data-go="works">Nanoscale 2024</a></li></ul>
             <div class="jr-photos">
-              <figure class="jr-ph jr-ph-always" tabindex="0"><img src="Images/career/brown_university_hall.jpg" width="1280" height="720" alt="Aerial view at dusk of University Hall and the Brown University campus in autumn colours" title="Photo by Brown University" loading="lazy" /><figcaption><span>University Hall, Brown University</span><span class="jr-ph-credit">Photo by Brown University</span></figcaption></figure>
+              <figure class="jr-ph" tabindex="0"><span class="jr-ph-im"><img src="Images/career/brown_university_hall.jpg" width="1280" height="720" alt="Aerial view at dusk of University Hall and the Brown University campus in autumn colours" title="Photo by Brown University" loading="lazy" /><span class="jr-ph-credit">Photo by Brown University</span></span><figcaption><span>University Hall, Brown University</span></figcaption></figure>
             </div>
           </article>
         </li>
@@ -2879,7 +2892,7 @@ h1.name .grad { margin-left: 0; }   /* v24: a real space now separates the two p
             </ul>
             <ul class="jr-tags"><li>X-ray spectroscopy</li><li>Synchrotron</li></ul>
             <div class="jr-photos">
-              <figure class="jr-ph jr-ph-always" tabindex="0"><img src="Images/career/bnl_aerial_nsls2.jpg" width="1280" height="960" alt="Aerial view of Brookhaven National Laboratory with the ring of the National Synchrotron Light Source II in the foreground" title="Image courtesy of Brookhaven National Laboratory" loading="lazy" /><figcaption><span>National Synchrotron Light Source II from the air</span><span class="jr-ph-credit">Image courtesy of Brookhaven National Laboratory</span></figcaption></figure>
+              <figure class="jr-ph jr-ph-always" tabindex="0"><span class="jr-ph-im"><img src="Images/career/bnl_aerial_nsls2.jpg" width="1280" height="960" alt="Aerial view of Brookhaven National Laboratory with the ring of the National Synchrotron Light Source II in the foreground" title="Image courtesy of Brookhaven National Laboratory" loading="lazy" /></span><figcaption><span>National Synchrotron Light Source II from the air</span><span class="jr-ph-credit">Image courtesy of Brookhaven National Laboratory</span></figcaption></figure>
             </div>
           </article>
         </li>
@@ -2902,7 +2915,7 @@ h1.name .grad { margin-left: 0; }   /* v24: a real space now separates the two p
             </ul>
             <ul class="jr-tags"><li>Plasmonics</li><li>Gold nanoparticles</li><li><a href="#works" data-go="works">PCCP 2024</a></li></ul>
             <div class="jr-photos">
-              <figure class="jr-ph" tabindex="0"><img src="Images/career/eth_hoenggerberg_aerial.jpg" width="1280" height="959" alt="Aerial view of the ETH Zurich campus on the Hönggerberg, with the city and Lake Zurich behind it" title="© Alessandro Della Bella / ETH Zurich" loading="lazy" /><figcaption><span>Hönggerberg campus, ETH Zurich</span><span class="jr-ph-credit">© Alessandro Della Bella / ETH Zurich</span></figcaption></figure>
+              <figure class="jr-ph" tabindex="0"><span class="jr-ph-im"><img src="Images/career/eth_hoenggerberg_aerial.jpg" width="1280" height="959" alt="Aerial view of the ETH Zurich campus on the Hönggerberg, with the city and Lake Zurich behind it" title="© Alessandro Della Bella / ETH Zurich" loading="lazy" /><span class="jr-ph-credit">© Alessandro Della Bella / ETH Zurich</span></span><figcaption><span>Hönggerberg campus, ETH Zurich</span></figcaption></figure>
             </div>
           </article>
         </li>
@@ -2922,7 +2935,7 @@ h1.name .grad { margin-left: 0; }   /* v24: a real space now separates the two p
             </ul>
             <ul class="jr-tags"><li>Automation</li><li>Industrial robotics</li><li>Control engineering</li></ul>
             <div class="jr-photos">
-              <figure class="jr-ph jr-ph-logo" tabindex="0"><img src="Images/career/cap_logo.jpg" width="900" height="756" alt="Logo of CAP., part of TGW Future Wings" title="Logo © TGW Future Wings GmbH · design: REICHL UND PARTNER" loading="lazy" /><figcaption><span>CAP., part of TGW Future Wings</span><span class="jr-ph-credit">Logo © TGW Future Wings GmbH · design: REICHL UND PARTNER</span></figcaption></figure>
+              <figure class="jr-ph jr-ph-logo" tabindex="0"><span class="jr-ph-im"><img src="Images/career/cap_logo.jpg" width="900" height="756" alt="Logo of CAP., part of TGW Future Wings" title="Logo © TGW Future Wings GmbH · design: REICHL UND PARTNER" loading="lazy" /><span class="jr-ph-credit">Logo © TGW Future Wings GmbH · design: REICHL UND PARTNER</span></span><figcaption><span>CAP., part of TGW Future Wings</span></figcaption></figure>
             </div>
           </article>
         </li>
@@ -2941,7 +2954,7 @@ h1.name .grad { margin-left: 0; }   /* v24: a real space now separates the two p
             </ul>
             <ul class="jr-tags"><li>Classics</li><li>Matura</li></ul>
             <div class="jr-photos">
-              <figure class="jr-ph" tabindex="0"><img src="Images/career/melk_abbey_winter.jpg" width="1280" height="809" alt="Aerial view of Melk Abbey above the town of Melk and the Danube in winter" title="© Melk Abbey, Franz Gleiß" loading="lazy" /><figcaption><span>Melk Abbey in winter</span><span class="jr-ph-credit">© Melk Abbey, Franz Gleiß</span></figcaption></figure>
+              <figure class="jr-ph" tabindex="0"><span class="jr-ph-im"><img src="Images/career/melk_abbey_winter.jpg" width="1280" height="809" alt="Aerial view of Melk Abbey above the town of Melk and the Danube in winter" title="© Melk Abbey, Franz Gleiß" loading="lazy" /><span class="jr-ph-credit">© Melk Abbey, Franz Gleiß</span></span><figcaption><span>Melk Abbey in winter</span></figcaption></figure>
             </div>
           </article>
         </li>
