@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- dgschauer.com — website v3.4 · November 2026: light institutional theme, education timeline, research prose with lab figures, Apps & Algorithms menu, #hash page links -->
+<!-- dgschauer.com — website v3.5 · December 2026: light institutional theme, education timeline, research prose with lab figures, Apps & Algorithms menu, #hash page links -->
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
@@ -2534,6 +2534,18 @@ h1.name .grad { margin-left: 0; }   /* v24: a real space now separates the two p
 .jr-ph.jr-ph-logo { border: 0; background: none; }
 .jr-ph.jr-ph-logo .jr-ph-im { border: 1px solid var(--line); background: #fff; }
 @media (hover: none) { .jr-ph.jr-ph-logo img { border: 0; } }
+
+/* ── v3.5 · two photographs at one station (Columbia): side by side, same height, each with its own name and credit ── */
+.jr-photos.jr-pair { display: flex; gap: 12px; align-items: flex-start; }
+.jr-photos.jr-pair .jr-ph { min-width: 0; }
+.jr-photos.jr-pair figcaption { font-size: 0.8rem; line-height: 1.35; }
+@media (min-width: 1100px) { .journey .jr-card:has(> .jr-pair) { grid-template-columns: minmax(0, 1fr) 460px; } }
+.jr-ph .jr-ph-im .jr-ph-credit { overflow-wrap: anywhere; }
+@media (max-width: 600px) {       /* phones: the two photographs go one below the other, each at full width */
+  .jr-photos.jr-pair { flex-direction: column; gap: 1rem; }
+  .jr-photos.jr-pair .jr-ph { flex: none !important; width: 100%; }
+  .jr-photos.jr-pair figcaption { font-size: inherit; }
+}
 </style>
 </head>
 <body>
@@ -2814,8 +2826,9 @@ h1.name .grad { margin-left: 0; }   /* v24: a real space now separates the two p
               <li>Teaching assistant, 2025 — 2026: Analysis of Chemical Engineering Problems (Prof. Alexander Urban) and Principles of Chemical Engineering Thermodynamics (Prof. Mijo Simunovic)</li>
             </ul>
             <ul class="jr-tags"><li>DNA origami</li><li>Self-assembly</li></ul>
-            <div class="jr-photos">
-              <div class="jr-ph jr-ph-empty" role="img" aria-label="Photograph of Columbia University to follow"><span>Columbia University</span><i>Photograph to follow</i></div>
+            <div class="jr-photos jr-pair">
+              <figure class="jr-ph" style="flex: 1.014 1 0%" tabindex="0"><span class="jr-ph-im"><img src="Images/career/columbia_alma_mater.jpg" width="900" height="888" alt="The bronze statue Alma Mater by Daniel Chester French, seated with raised arms in front of Low Library at Columbia University" title="Eileen Barroso/Columbia University" loading="lazy" /><span class="jr-ph-credit">Eileen Barroso/Columbia University</span></span><figcaption><span>Alma Mater by Daniel Chester French, in front of Low Library</span></figcaption></figure>
+              <figure class="jr-ph" style="flex: 1.502 1 0%" tabindex="0"><span class="jr-ph-im"><img src="Images/career/columbia_morningside_campus.jpg" width="1280" height="852" alt="View at dusk from the Northwest Corner Building over Columbia’s Morningside campus toward the lights of Manhattan" title="Eileen Barroso/Columbia University" loading="lazy" /><span class="jr-ph-credit">Eileen Barroso/Columbia University</span></span><figcaption><span>Morningside campus and New York City from the Northwest Corner Building</span></figcaption></figure>
             </div>
           </article>
         </li>
